@@ -209,7 +209,8 @@ const BOOKS = [
       "Università di Pisa, Palazzo Blu, 4 ottobre 2019",
       "Salon du livre de Versailles, 23-24 novembre 2019",
       {t: "ANPI, Milano, 28 ottobre 2021", url: "https://www.youtube.com/watch?v=RTK0IkcTyAU"},
-      "Unicoop Coop.fi, Arezzo (Pomeriggi in Biblioteca), 21 aprile 2023"
+      "Unicoop Coop.fi, Arezzo (Pomeriggi in Biblioteca), 21 aprile 2023",
+      {t: "Video in occasione della pubblicazione della traduzione in francese 22 maggio 2024", url: "https://www.youtube.com/watch?v=iFF5RCKZ7ag"} 
     ],
     reviews: [
       "Il Secolo XIX, 7 dicembre 2012",

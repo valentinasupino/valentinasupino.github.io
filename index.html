@@ -364,9 +364,18 @@ function makeChips(rowId, entries, key){
   });
 }
 
+/* Una voce può essere una semplice stringa oppure { t: "testo", url: "https://..." } */
+function itemHTML(i){
+  if (typeof i === "string") return esc(i);
+  const safe = /^https?:\/\//i.test(i.url || "");
+  return safe
+    ? `<a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.t)}</a>`
+    : esc(i.t);
+}
+
 function listBlock(title, items){
   if (!items.length) return "";
-  return `<details><summary>${title} (${items.length})</summary><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></details>`;
+  return `<details><summary>${title} (${items.length})</summary><ul>${items.map(i => `<li>${itemHTML(i)}</li>`).join("")}</ul></details>`;
 }
 
 function bookCard(b, idx){

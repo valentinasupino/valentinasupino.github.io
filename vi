@@ -203,7 +203,7 @@ const BOOKS = [
       "Montevarchi, 8 marzo 2018",
       "Comune di Dicomano, 11 maggio 2018",
       "La Dispensa, Strada in Chianti, con Valdo Spini e Marta Baiardi, 27 giugno 2018",
-      "Maison de l’Italie, Parigi, 6 marzo 2019",
+      {t: "Maison de l’Italie, Parigi, 6 marzo 2019", url:"https://www.youtube.com/watch?v=aWUk8htkht0"},
       {t: "Circolo Rosselli, con Sandra Bonsanti e Valdo Spini, 30 settembre 2019", url:"https://www.youtube.com/watch?v=1NeP9OI7qcs"},
       "Rendez-vous de l’histoire, Blois, 9-13 ottobre 2019",
       "Università di Pisa, Palazzo Blu, 4 ottobre 2019",
@@ -249,7 +249,7 @@ const BOOKS = [
     ],
     awards: ["Premio «Fiorino d’oro di Firenze», dicembre 2016"],
     events: [
-      {t: "Palazzo Strozzi / Gabinetto Vieusseux, con Carlo Sisi, Firenze, 15 settembre 2016", url:"https://drive.google.com/file/d/13SfZIuTHBlrDVzXnHkrSCPXCuWxub9Bv/view?usp=sharing"},
+      {t: "Palazzo Strozzi / Gabinetto Vieusseux, con Carlo Sisi, Firenze, 15 settembre 2016", url:"https://drive.google.com/file/d/1Bq_wfpNNscTnVf3th5laMiSYXcaBJFGS/view?usp=sharing"},
       "Libreria Pellegrini, Pisa, con il Prof. Stefano Garzonio, 9 ottobre 2017",
       {t: "Archiginnasio di Bologna, presentazione di Marco Bazzocchi, 24 settembre 2018", url: "https://www.youtube.com/watch?v=F8O3vBiYJBA" },
       "Comune di Lucca (Sala Maria Elettra Martini), con Margherita Loy, 17 giugno 2019",
